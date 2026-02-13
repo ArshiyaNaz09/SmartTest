@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">SmartControl</string>
+    <string moduleConfig="true" name="CodePushDeploymentKey"></string>
+    <string moduleConfig="true" name="Staging"></string>
+</resources>

@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "678002636360",
+    "project_id": "smart-control-2f145",
+    "storage_bucket": "smart-control-2f145.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:678002636360:android:610d50346a4d4d35cb0a7d",
+        "android_client_info": {
+          "package_name": "com.smartcontrol"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "678002636360-tj69gtj0oscgumrjarioggrqhod4q0r7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCNgxyOTPJ4RWm-GZp_t132gtPqYFN99t8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "678002636360-tj69gtj0oscgumrjarioggrqhod4q0r7.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
